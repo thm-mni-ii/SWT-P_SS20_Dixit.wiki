@@ -1,0 +1,14 @@
+## Willkomem zu dem SWT-P_SS20_Dixit  Wiki
+In diesem Wiki findet ihr alle Informationen zu userem Dixit Projekt.
+Hier wird eine Übersicht übr unser Spielprinzip, die Entwickelung in Form von Sprits und unsere verwendeten Technologien gegeben.
+
+
+## Spielprinzip
+Unser Dixit-Lernspiel basiert auf den Regeln des Gesellschaftsspiels Dixit.
+
+Eine Runde beginnt mit dem Sammeln von Antworten zu einer gegebenen Frage. Dabei soll sich jeder eine möglichst plausibele (aber nicht korrekte) Antwort ausdenken und abgeben.
+In der Quizphase stehen alle von den Spielern eingereichten Antworten und die von Computer zu Verfügung gestellte richtige Anwort zur Auswahl. Die Spieler sollen die Frage nach bestem Wissen beantworten.
+Nach der Beantwortung kommt die Auswertung.
+Punkte werden für die richtige Antwort vergeben und man kann Extrapunkte erhalten, wenn Mitspieler auf die eigene, selbstausgedachte Antwort tippen. (Für Tippen auf die eigene Antwort gibt es keine Punkte)
+
+Man kann beliebig viele Runden spielen, am Ende gewinnt der Spieler mit den meisten Punkten :)

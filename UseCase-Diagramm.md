@@ -1,6 +1,6 @@
 ## UseCase-Diagramm für den Ablauf einer Runde
 
-[[Documentation/UseCaseDiagrams/useCaseGame.png]]
+![Use Case of One Round](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/UseCaseDiagrams/useCaseGame.png)
 
 ### Antwortsammelphase
 |   |   |
@@ -76,4 +76,4 @@ Allgemein in welchem "Rahmen" soll das Spiel stattfinden (?)
 * gibt es offene und geschlossene Räume (?)
 
 
-[[Documentation/UseCaseDiagrams/useCaseRoom.png]]
+![Use Case Room](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/UseCaseDiagrams/useCaseRoom.png)

@@ -11,7 +11,7 @@
 |Vorbedingungen      | Die Frage muss angezeigt werden und ein Antwortfeld muss vorhanden sein.  |
 |Nachbedingungen     | Die ausgewählte Anwort muss gespeichert sein.|
 |Auslösendes Ereignis|Beginn der Runde|
-|Ablauf              |Standardablauf: <br>  * der Spieler denkt sich eine Antwort aus in gibt sie im dafür vorgesehenen Feld ein <br>* der Spieler klickt auf ein Abgebenfeld <br> Spezialfall:<br>* der Spieler hat in der vorgesehenen Zeit ein unvollständige Antwort abzugeben <br>* unvollständige Abgabe (?) <br> Spezialfall:<br>* der Spieler hat in der vorgesehenen Zeit keine Antwort abzugeben<br>* Minuspunkte (?)|
+|Ablauf              |Standardablauf: <br>  * der Spieler denkt sich eine Antwort aus in gibt sie im dafür vorgesehenen Feld ein <br>* der Spieler klickt auf ein Abgebenfeld <br> Spezialfall:<br>* der Spieler hat in der vorgesehenen Zeit ein unvollständige Antwort abzugeben <br>* unvollständige Abgabe (?) <br> Spezialfall:<br>* der Spieler hat in der vorgesehenen Zeit keine Antwort abgegeben<br>* Minuspunkte (?)|
 
 ### Auswahlphase
 |   |   |

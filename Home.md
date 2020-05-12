@@ -6,7 +6,7 @@ Hier wird eine Übersicht übr unser Spielprinzip, die Entwickelung in Form von 
 ## Spielprinzip
 Unser Dixit-Lernspiel basiert auf den Regeln des Gesellschaftsspiels Dixit.
 
-Eine Runde beginnt mit dem Sammeln von Antworten zu einer gegebenen Frage. Dabei soll sich jeder eine möglichst plausibele (aber nicht korrekte) Antwort ausdenken und abgeben.
+Eine Runde beginnt mit dem Sammeln von Antworten zu einer gegebenen Frage. Dabei soll sich jeder eine möglichst plausible (aber nicht korrekte) Antwort ausdenken und abgeben.
 In der Quizphase stehen alle von den Spielern eingereichten Antworten und die von Computer zu Verfügung gestellte richtige Anwort zur Auswahl. Die Spieler sollen die Frage nach bestem Wissen beantworten.
 Nach der Beantwortung kommt die Auswertung.
 Punkte werden für die richtige Antwort vergeben und man kann Extrapunkte erhalten, wenn Mitspieler auf die eigene, selbstausgedachte Antwort tippen. (Für Tippen auf die eigene Antwort gibt es keine Punkte)

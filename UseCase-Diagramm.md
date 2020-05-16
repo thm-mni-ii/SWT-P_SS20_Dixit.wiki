@@ -11,7 +11,7 @@
 |Vorbedingungen      | Die Frage muss angezeigt werden und ein Antwortfeld muss vorhanden sein.  |
 |Nachbedingungen     | Die ausgewählte Anwort muss gespeichert sein.|
 |Auslösendes Ereignis|Beginn der Runde|
-|Ablauf              |Standardablauf: <br>  * der Spieler denkt sich eine Antwort aus in gibt sie im dafür vorgesehenen Feld ein <br>* der Spieler klickt auf ein Abgebenfeld <br> Spezialfall:<br>* der Spieler hat in der vorgesehenen Zeit ein unvollständige Antwort abzugeben <br>* unvollständige Abgabe (?) <br> Spezialfall:<br>* der Spieler hat in der vorgesehenen Zeit keine Antwort abgegeben<br>* Minuspunkte (?)|
+|Ablauf              |Standardablauf: <br>  * der Spieler denkt sich eine Antwort aus in gibt sie im dafür vorgesehenen Feld ein <br>* der Spieler klickt auf ein Abgebenfeld <br> -> erfolgreiche Abgabe <br><br> Spezialfall: Leere Antwort <br>* Der Spieler gibt eine leere Antwort ab <br> -> Fehlerhafte Abgabe <br><br> Spezialfall: Keine oder eine unvollständige Antwort <br>* der Spieler hat in der vorgesehenen Zeit nicht auf den Abgabebutton geklickt <br> -> Fehlerhafte Abgabe <br><br> Spezialfall: Richtige Antwort <br>* Ein Spieler gibt die richtige Antwort ein  <br> -> Fehlerhafte Abgabe <br><br><br> Erfolgreiche Abgabe: <br>  * die Antwort wird an das Spiel übermittelt <br> Fehlerhaft Abgabe: <br> * der Spieler erhält einen Minuspunkt und darf nicht an der Auswahlphase teilnehmen 
 
 ### Auswahlphase
 |   |   |
@@ -22,7 +22,7 @@
 |Vorbedingungen      | Alle zuvor eingetragenen falschen Antworten liegen als Daten vor und die richtige Antwort wird vom System zur Verfügung gestellt. |
 |Nachbedingungen     | Der Spieler hat eine Antwort ausgewählt, zu jedem Spieler wird die Antwort gespeichert|
 |Auslösendes Ereignis|Ende der Antwortsammelphase|
-|Ablauf              | Standardablauf: <br>* Alle zuvor eingetragenen falschen Antworten und die vom System zur Verfügung gestellte richtige Antwort werden angezeigt<br>* der Spieler klickt (mit der Maus oder Tastaturauswahl) auf eine Antwort<br>* diese Antwort wird vom System hervorgehoben und gespeichert<br>Spezialfall:<br>* Alle zuvor eingetragenen falschen Antworten und die vom System zur Verfügung gestellte richtige Antwort werden angezeigt<br>* der Spieler wählt in der vorgesehenen Zeit keine Antwort aus<br>* keine Antwort wird hervorgehoben und eine leere oder keine gespeichert|
+|Ablauf              | Standardablauf: <br>* Alle zuvor eingetragenen unterschiedlichen falschen Antworten und die vom System zur Verfügung gestellte richtige Antwort werden angezeigt<br>* der Spieler klickt (mit der Maus oder Tastaturauswahl) auf eine Antwort<br>* diese Antwort wird vom System hervorgehoben und gespeichert <br><br> Spezialfall: Keine Auswahl<br>* der Spieler wählt in der vorgesehenen Zeit keine Antwort aus <br>* keine Antwort wird hervorgehoben und eine leere oder keine gespeichert <br><br> Spezialfall: Mehrere Spieler haben die gleiche falsche Antwort abgeben <br> * Unterscheidung: Stehen noch min 2 vers. falsche Antwort zur Verfügung? <br> **  ja -> die mehrfache Antwort wird nur einmal angezeigt <br> ** nein -> (?) die Runde überspringen und keiner erhält Punkte |
 
 
 ### Auswertungsphase
@@ -34,7 +34,7 @@
 |Vorbedingungen      | Alle Daten sind vorhanden (welcher Spieler, welche Antwort ausgewählt hat und welche die korrekte ist). |
 |Nachbedingungen     | Die gesamten Punkte der jeweiligen Spieler werden gespeichert (Rundenweise Aktualisierung)|
 |Auslösendes Ereignis|Ende der Auswahlphase|
-|Ablauf              | Standardablauf: <br>* das System errechnet die Punkte aus den vorhanden Daten:<br>** für die richtige Antworten erhält ein Spieler (?) Punkte<br>** für jeden anderen Spieler der auf die eigene Antwort tippt, erhält der Spieler (?) Punkte<br>** Sind die Punkte Frameworkabhänig (?) wenn ja, was wären angemessene Punkte|
+|Ablauf              | Standardablauf: <br>* das System errechnet die Punkte aus den vorhanden Daten:<br>** für die richtige Antworten erhält ein Spieler 3 Punkte<br>** für jeden anderen Spieler der auf die eigene Antwort tippt, erhält der Spieler einen Punkt|
 
 
 ### Runde

@@ -22,7 +22,7 @@
 |Vorbedingungen      | Alle zuvor eingetragenen falschen Antworten liegen als Daten vor und die richtige Antwort wird vom System zur Verfügung gestellt. |
 |Nachbedingungen     | Der Spieler hat eine Antwort ausgewählt, zu jedem Spieler wird die Antwort gespeichert|
 |Auslösendes Ereignis|Ende der Antwortsammelphase|
-|Ablauf              | Standardablauf: <br>* Alle zuvor eingetragenen unterschiedlichen falschen Antworten und die vom System zur Verfügung gestellte richtige Antwort werden angezeigt<br>* der Spieler klickt (mit der Maus oder Tastaturauswahl) auf eine Antwort<br>* diese Antwort wird vom System hervorgehoben und gespeichert <br><br> Spezialfall: Keine Auswahl<br>* der Spieler wählt in der vorgesehenen Zeit keine Antwort aus <br>* keine Antwort wird hervorgehoben und eine leere oder keine gespeichert <br><br> Spezialfall: Mehrere Spieler haben die gleiche falsche Antwort abgeben <br> * Unterscheidung: Stehen noch min 2 vers. falsche Antwort zur Verfügung? <br> **  ja -> die mehrfache Antwort wird nur einmal angezeigt <br> ** nein -> (?) die Runde überspringen und keiner erhält Punkte |
+|Ablauf              | Standardablauf: <br>* Alle zuvor eingetragenen unterschiedlichen falschen Antworten und die vom System zur Verfügung gestellte richtige Antwort werden angezeigt<br>* der Spieler klickt (mit der Maus oder Tastaturauswahl) auf eine Antwort<br>* diese Antwort wird vom System hervorgehoben und gespeichert <br><br> Spezialfall: Keine Auswahl<br>* der Spieler wählt in der vorgesehenen Zeit keine Antwort aus <br>* keine Antwort wird hervorgehoben und eine leere oder keine gespeichert <br><br> Spezialfall: Mehrere Spieler haben die gleiche falsche Antwort abgeben <br> * Unterscheidung: Stehen noch min 2 vers. falsche Antwort zur Verfügung? <br> **  ja -> die mehrfache Antwort wird nur einmal angezeigt <br> ** nein -> Abbruch der Runde <br><br> Spezialfall: Nur noch ein  Spieler <br>* der eine Spieler erhält einen Punkt <br> -> Abbruch der Runde <br><br> Spezialfall: Kein Spieler <br>* alle Spieler sind bei der Sammelphase aus der Runde ausgeschieden <br> -> Abbruch der Runde <br><br><br>Abbruch der Runde: <br>* die richtige Antwort wird angezeigt, die Runde überspringen und keiner erhält Punkte |
 
 
 ### Auswertungsphase
@@ -34,7 +34,7 @@
 |Vorbedingungen      | Alle Daten sind vorhanden (welcher Spieler, welche Antwort ausgewählt hat und welche die korrekte ist). |
 |Nachbedingungen     | Die gesamten Punkte der jeweiligen Spieler werden gespeichert (Rundenweise Aktualisierung)|
 |Auslösendes Ereignis|Ende der Auswahlphase|
-|Ablauf              | Standardablauf: <br>* das System errechnet die Punkte aus den vorhanden Daten:<br>** für die richtige Antworten erhält ein Spieler 3 Punkte<br>** für jeden anderen Spieler der auf die eigene Antwort tippt, erhält der Spieler einen Punkt|
+|Ablauf              | Standardablauf: <br>* das System errechnet die Punkte aus den vorhanden Daten:<br>** für die richtige Antworten erhält ein Spieler 3 Punkte<br>** für jeden anderen Spieler der auf die eigene Antwort tippt, erhält der Spieler einen Punkt <br><br> Spezialfall: Tipp auf eigene Antwort <br>* ein Spieler hat auf seine eigene Antwort getippt <br> -> der Spieler erhält einen Minuspunkt|
 
 
 ### Runde
@@ -57,23 +57,8 @@
 |Akteure             | Alle Spieler, System |
 |Vorbedingungen      | Keine |
 |Nachbedingungen     | Die Ergebnisse festgehalten|
-|Auslösendes Ereignis| Start eine Spielss|
-|Ablauf              | noch unklar ...|
-
-Möglicher Ablauf:
-* Spiel mit Name, Rundenanzahl (?) (oder nach jeder Runde Frage nach neuer?), Anzahl der Spieler (?) wird erstellt
-* Leute treten dem Spiel beitreten
-* Spiel wird mit den Anzahl der Runden durchlaufen
-* Spielabschluss: Ranking wird angezeigt und ein neues Spiel kann am selben Tisch gestartet werden (?)
-
-
-Allgemein in welchem "Rahmen" soll das Spiel stattfinden (?)
-* Spieler betritt Dixit-Raum
-* Spieler wählte oder erstellt Unterraum (Tisch)
-* Kann man einem Tisch nur beitreten wenn gerade kein Spiel stattfindt (?) oder was passiert wenn am einem bestehenden Spiel betritt?
-* An einem Tisch kann immer nur ein Spiel gleichzeitig stattfinden
-* Wer startet ein Spiel (?) gibt es eine Warte-auf-andere-Spieler-Phase (?)
-* gibt es offene und geschlossene Räume (?)
+|Auslösendes Ereignis| Betreten des Dixit-Raums|
+|Ablauf              | Standablauf: <br> * Spielkonfiguration mit Anzahl der Runden<br>* Spielstart <br> * Durchlauf der Runden <br> * Ranking <br>* Möglichkeit neues Spiel zu starten <br><br> Spezialfall: <3 Spieler <br>* die Mindestspieleranzahl von 3 ist nicht erreicht <br> -> Spiel kann nicht gestartet werden|
 
 
 ![Use Case Room](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/UseCaseDiagrams/useCaseRoom.png)

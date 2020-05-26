@@ -34,7 +34,7 @@
 |Vorbedingungen      | Alle Daten sind vorhanden (welcher Spieler, welche Antwort ausgewählt hat und welche die korrekte ist). |
 |Nachbedingungen     | Die gesamten Punkte der jeweiligen Spieler werden gespeichert (Rundenweise Aktualisierung)|
 |Auslösendes Ereignis|Ende der Auswahlphase|
-|Ablauf              | Standardablauf: <br>* das System errechnet die Punkte aus den vorhanden Daten:<br>** für die richtige Antworten erhält ein Spieler 3 Punkte<br>** für jeden anderen Spieler der auf die eigene Antwort tippt, erhält der Spieler einen Punkt <br><br> Spezialfall: Tipp auf eigene Antwort <br>* ein Spieler hat auf seine eigene Antwort getippt <br> -> der Spieler erhält einen Minuspunkt|
+|Ablauf              | Standardablauf: <br> * Richigte Anwort wird hervorgeheben <br> * Weiter-Button erscheint <br> * alle Spieler klicken weiter (notfalls mit Timer oder Kickoff) <br> * Ranking mit Punkten erscheint <br><br> Punkte: <br>* für die richtige Antworten erhält ein Spieler 3 Punkte<br>* für jeden anderen Spieler der auf die eigene Antwort tippt, erhält der Spieler einen Punkt <br><br> Spezialfall: Tipp auf eigene Antwort <br>* ein Spieler hat auf seine eigene Antwort getippt <br> -> der Spieler erhält einen Minuspunkt|
 
 
 ### Runde

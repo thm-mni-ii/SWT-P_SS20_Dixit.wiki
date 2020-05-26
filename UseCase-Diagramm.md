@@ -58,7 +58,7 @@
 |Vorbedingungen      | Keine |
 |Nachbedingungen     | Die Ergebnisse festgehalten|
 |Auslösendes Ereignis| Betreten des Dixit-Raums|
-|Ablauf              | Standablauf: <br> * Spielkonfiguration mit Anzahl der Runden<br>* Spielstart <br> * Durchlauf der Runden <br> * Ranking <br>* Möglichkeit neues Spiel zu starten <br><br> Spezialfall: <3 Spieler <br>* die Mindestspieleranzahl von 3 ist nicht erreicht <br> -> Spiel kann nicht gestartet werden|
+|Ablauf              | Standablauf: <br> * Spielkonfiguration mit Anzahl der Runden<br>* Spielstart <br> * Durchlauf der Runden <br> * Ranking <br>* Möglichkeit neues Spiel zu starten <br><br> Spezialfall: <2 Spieler <br>* die Mindestspieleranzahl von 2 ist nicht erreicht <br> -> Spiel kann nicht gestartet werden|
 
 
 ![Use Case Room](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/UseCaseDiagrams/useCaseRoom.png)

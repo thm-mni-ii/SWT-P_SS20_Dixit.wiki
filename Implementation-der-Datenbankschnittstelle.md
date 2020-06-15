@@ -26,7 +26,7 @@ private Lazy<FirebaseFirestore> _db = new Lazy<FirebaseFirestore>(() =>
     });
     public FirebaseFirestore db => _db.Value;
 ```
-Spielintern werden Fragen und Fragensammlungen durch die Klassen Question und QuestionSet repräsentiert.
+Spielintern werden Fragen und Fragensammlungen durch die Klassen `Question` und `QuestionSet` repräsentiert.
 Fragen und Fragensammlungen werden wie folgt aus der Datenbank geholt:
 
 Fragen:

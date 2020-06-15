@@ -4,6 +4,7 @@
 * 3D Design
 * Zusätzliche falsche Antwort generieren lassen 
 * Zusätzliche falsche Antworten durch Computer generiert auf Basis von oft getippten falschen Antworten
+* Fragen bzw Fragenset Auswahl zu Beginn des Spiels durch Host (+ Anzahl der gewünschten Runden)
 
 ### Visuelle Features:
 * Karten umdrehen

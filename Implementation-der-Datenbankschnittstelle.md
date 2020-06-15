@@ -5,7 +5,7 @@ Zum Speichern unserer Fragen nutzen wir Cloud Firestore. Daten werden in folgend
     * Docent: String
     * Module: String
     * Name: String
-    * Questions[]: DocumentReference
+    * Questions: DocumentReference[]
   * Questions
     * Answer: String
     * Difficulty: int

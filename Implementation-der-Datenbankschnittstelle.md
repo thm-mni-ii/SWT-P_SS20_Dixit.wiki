@@ -15,7 +15,7 @@ Es können also Fragen und Fragensammlungen angelegt werden.
 
 # Benutzung in Unity
 Um Daten von der Datenbank anfragen zu können muss für das Projekt eine Standartinstanz also eine Referenz auf die genutzte Datenbank gesetzt werden.
-```
+```csharp
 private Lazy<FirebaseFirestore> _db = new Lazy<FirebaseFirestore>(() =>
     {
         // Set up the Editor before calling into the database.
@@ -30,7 +30,7 @@ Spielintern werden Fragen und Fragensammlungen durch die Klassen Question und Qu
 Fragen und Fragensammlungen werden wie folgt aus der Datenbank geholt:
 
 Fragen:
-```
+```csharp
 return await reference.GetSnapshotAsync().ContinueWith<Question>((task) =>
         {
             if (task.IsFaulted) throw task.Exception;
@@ -45,7 +45,7 @@ return await reference.GetSnapshotAsync().ContinueWith<Question>((task) =>
         });
 ```
 Fragensammlungen:
-```
+```csharp
 return await docRef.GetSnapshotAsync().ContinueWith<QuestionSet>((task) =>
         {
             if (task.IsFaulted) throw task.Exception;

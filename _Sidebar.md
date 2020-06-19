@@ -16,4 +16,4 @@
 * [1. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/1.-Sprint)
 * [2. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/2.-Sprint)
 * [3. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/3.-Sprint)
-* [3. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/4.-Sprint)
+* [4. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/4.-Sprint)

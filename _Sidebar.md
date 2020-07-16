@@ -2,6 +2,8 @@
 ### Generell
 * [Home](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki)
 * [Ein Dixit Spiel](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Ein-Dixit-Spiel)
+
+### Spiel-Entwickelung
 * [Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mockups)
 * [Klassendiagramm](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Class-Diagram)
 * [UseCase Diagramm](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/UseCase-Diagramm)

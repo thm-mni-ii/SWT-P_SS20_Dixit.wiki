@@ -4,7 +4,7 @@ Hier wird eine Übersicht übr unser Spielprinzip, die Entwickelung in Form von 
 
 
 ## Spielprinzip
-Unser Dixit-Lernspiel basiert auf den Regeln des Gesellschaftsspiels Dixit.
+Unser Dixit-Lernspiel ist eine [Abwandelung des Gesellschaftsspiels Dixit](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Ein-Dixit-Spiel).
 
 Eine Runde beginnt mit dem Sammeln von Antworten zu einer gegebenen Frage. Dabei soll sich jeder eine möglichst plausible (aber nicht korrekte) Antwort ausdenken und abgeben.
 In der Quizphase stehen alle von den Spielern eingereichten Antworten und die von Computer zu Verfügung gestellte richtige Anwort zur Auswahl. Die Spieler sollen die Frage nach bestem Wissen beantworten.

@@ -4,6 +4,8 @@ In der Auswahlphase gilt es die richtige Antwort zu finden.
 
 Jeder Spieler hat nun bis zum Ablauf des Timers Zeit, eine Antwort auszuwählen. Innerhalb dieser Zeit kann man sich auch beliebig zwischen den Antworten um entscheiden. Was bei 0s ausgewählt ist, wird abgegeben.
 
+Wenn man nichts ausgewählt, bekommt man auch keine Punkte.
+
 ## Ein Sonderfall
 Wenn in der [Antwortsammelphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Antwortsammelphase) nicht genug unterschiedliche falsche Antworten angegeben wurden, wird die Runde aufgelöst. Damit jeder Spieler eine gute Auswahl treffen kann, müssen mindestens drei Antworten zur Verfügung stehen. Denn ohne die eigne Abgabe hat man so noch zwei Antworten zwischen denen man sich entscheiden kann. 
 

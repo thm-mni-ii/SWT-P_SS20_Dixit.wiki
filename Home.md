@@ -1,7 +1,7 @@
 ## Willkommen zu dem SWT-P_SS20_Dixit  Wiki
 In diesem Wiki findet ihr alle Informationen zu unserem Dixit Projekt.
 Hier wird eine Übersicht über unser Spielprinzip, die Entwickelung in Form von Sprints und unsere verwendeten Technologien gegeben.  
-Unser Dixit ein Lernspiel, dass die kompetitive und spielerische Komponenten ausnutzt, um den Nutzern eine [interessante und hilfreiche Lernumgebung](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Motivation-&-Vorteile) zu bieten. 
+Unser Dixit ist ein Lernspiel, dass die kompetitive und spielerische Komponenten ausnutzt, um den Nutzern eine [interessante und hilfreiche Lernumgebung](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Motivation-&-Vorteile) zu bieten. 
 
 
 ## Spielprinzip

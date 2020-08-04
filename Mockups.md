@@ -1,4 +1,4 @@
-## Mochups
+
 Hier findet ihr die ersten Entwürfe zu unserem Desgin.
 
 

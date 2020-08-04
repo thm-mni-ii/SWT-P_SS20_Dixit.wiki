@@ -13,7 +13,7 @@
 ### Spiellogik
 * Spielablauf - ein Überblick
 * Antwortsammelphase
-* Auswahlphase
+* [Auswahlphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswahlphase)
 * [Auswertungsphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswertungsphase)
 
 ### Funktionalität

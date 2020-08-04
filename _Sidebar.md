@@ -12,21 +12,21 @@
 
 ### Spiellogik
 * Spielablauf - ein Überblick
-* Antwortsammelphase
-* [Auswahlphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswahlphase)
-* [Auswertungsphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswertungsphase)
+* [Antwortsammelphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Antwortsammelphase)
+* [Auswahlphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswahlphase)
+* [Auswertungsphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswertungsphase)
 
 ### Funktionalität
 #### Datenbank
-* [Cloud Firestore](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Cloud-Firestore)
+* [Cloud Firestore*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Cloud-Firestore)
 * [Implementation der Datenbankschnittstelle](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Implementation-der-Datenbankschnittstelle)
 #### Netzwerk
-* [Mirror](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mirror)
+* [Mirror*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mirror)
 
 ### Sprintübersicht
 * [1. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/1.-Sprint)
 * [2. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/2.-Sprint)
 * [3. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/3.-Sprint)
 * [4. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/4.-Sprint)
-* [5. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/5.-Sprint)
-* [6. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/6.-Sprint)
+* [5. Sprint*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/5.-Sprint)
+* [6. Sprint*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/6.-Sprint)

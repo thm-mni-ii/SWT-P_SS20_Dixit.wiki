@@ -1,5 +1,6 @@
 # Erklärung zu Fragen
-Am Ende einer Runde haben Spieler, die die Frage nicht richtig beantworten konnten, die Möglichkeit sich zu der Thematik bzw. dem Begriff zu informieren. Für diese Spieler erscheint ein Screen mit Erklärungen und Fakten passend zum Thema der Frage. *Bild* 
+Am Ende einer Runde haben Spieler, die die Frage nicht richtig beantworten konnten, die Möglichkeit sich zu der Thematik bzw. dem Begriff zu informieren. Für diese Spieler erscheint ein Screen mit Erklärungen und Fakten passend zum Thema der Frage.   
+*Bild*   
 Dies bietet eine zusätzliche Lernfunktion, so wird nämlich nicht nur eine Antwort zu einer spezifischen Frage auswendig gelernt, sondern tatsächliches Verständnis des Themas ermöglicht.
 
 # Weiter Button

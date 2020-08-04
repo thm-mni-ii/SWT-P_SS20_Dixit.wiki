@@ -13,7 +13,7 @@
 ### Spiellogik
 * Spielablauf - ein Überblick
 * Antwortsammelphase
-* Auswqahlphase
+* Auswahlphase
 * Auswertungsphase
 
 ### Funktionalität

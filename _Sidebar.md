@@ -22,7 +22,7 @@
 * [Cloud Firestore*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Cloud-Firestore)
 * [Implementation der Datenbankschnittstelle](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Implementation-der-Datenbankschnittstelle)
 #### Netzwerk
-* [Mirror*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mirror)
+* [Mirror](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mirror)
 * [Netzwerkaufbau*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Netzwerkaufbau)
 
 ### Sprintübersicht

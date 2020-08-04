@@ -13,9 +13,9 @@
 ### Spiellogik
 * [Spielablauf - ein Überblick](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spielablauf---ein-%C3%9Cberblick)
 * [Spieleinstellung*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spieleinstellung)
-* [Antwortsammelphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Antwortsammelphase)
-* [Auswahlphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswahlphase)
-* [Auswertungsphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswertungsphase)
+* [Antwortsammelphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Antwortsammelphase)
+* [Auswahlphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswahlphase)
+* [Auswertungsphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswertungsphase)
 
 ### Funktionalität
 #### Datenbank

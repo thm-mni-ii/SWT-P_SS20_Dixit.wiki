@@ -9,6 +9,7 @@ Zum Speichern unserer Fragen nutzen wir Cloud Firestore. Daten werden in folgend
   * Questions
     * Answer: String
     * Difficulty: int
+    * Explanation: String
     * QuestionText: String
 
 Es können also Fragen und Fragensammlungen angelegt werden.

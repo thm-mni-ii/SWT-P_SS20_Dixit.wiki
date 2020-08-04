@@ -11,7 +11,7 @@
 * [mögliche Features](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/M%C3%B6gliche-Features)
 
 ### Spiellogik
-* Spielablauf - ein Überblick
+* [Spielablauf - ein Überblick*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spielablauf---ein-%C3%9Cberblick)
 * [Antwortsammelphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Antwortsammelphase)
 * [Auswahlphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswahlphase)
 * [Auswertungsphase*](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswertungsphase)

@@ -6,7 +6,7 @@
 
 ### Entwicklungs Prozess
 * [Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mockups)
-* [Planung des Netzwerkes](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Class-Diagram)
+* [Planung des Netzwerkes](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Planung-des-Netzwerks)
 * [UseCase Diagramm](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/UseCase-Diagramm)
 * [mögliche Features](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/M%C3%B6gliche-Features)
 

@@ -1,6 +1,7 @@
 ## Willkommen zu dem SWT-P_SS20_Dixit  Wiki
 In diesem Wiki findet ihr alle Informationen zu unserem Dixit Projekt.
-Hier wird eine Übersicht über unser Spielprinzip, die Entwickelung in Form von Sprints und unsere verwendeten Technologien gegeben.
+Hier wird eine Übersicht über unser Spielprinzip, die Entwickelung in Form von Sprints und unsere verwendeten Technologien gegeben.  
+Unser Dixit ein Lernspiel, dass die kompetitive und spielerische Komponenten ausnutzt, um den Nutzern eine [interessante und hilfreiche Lernumgebung](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Motivation-&-Vorteile) zu bieten. 
 
 
 ## Spielprinzip
@@ -12,5 +13,3 @@ Nach der Beantwortung kommt die Auswertung.
 Punkte werden für die richtige Antwort vergeben und man kann Extrapunkte erhalten, wenn Mitspieler auf die eigene, selbstausgedachte Antwort tippen. (Für Tippen auf die eigene Antwort gibt es keine Punkte)
 
 Man kann beliebig viele Runden spielen, am Ende gewinnt der Spieler mit den meisten Punkten :)
-
-Damit ist unser Dixit ein Lernspiel, dass die kompetitive und spielerische Komponenten ausnutzt, um den Nutzern eine [interessante und hilfreiche Lernumgebung](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Motivation-&-Vorteile) zu bieten. 

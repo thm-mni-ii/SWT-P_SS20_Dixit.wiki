@@ -6,18 +6,20 @@
 
 ### Entwicklungs Prozess
 * [Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mockups)
-* [Planung des Netzwerkes](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Planung-des-Netzwerks)
+* [Planung des Netzwerks](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Planung-des-Netzwerks)
 * [UseCase Diagramm](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/UseCase-Diagramm)
 * [mögliche Features](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/M%C3%B6gliche-Features)
 
-### Funktionalität
+### Spiellogik
 * Spielablauf - ein Überblick
 * Antwortsammelphase
 * Auswqahlphase
 * Auswertungsphase
 
-### Datenbank
+### Funktionalität
+#### Datenbank
 * [Implementation der Datenbankschnittstelle](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Implementation-der-Datenbankschnittstelle)
+#### Netzwerk
 
 ### Sprintübersicht
 * [1. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/1.-Sprint)

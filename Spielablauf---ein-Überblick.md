@@ -11,4 +11,4 @@ Man kann unser Spiel in die drei Phasen aufteilen:
 
 ![Bild der Spielphasen](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Course/course.jpg)
 
-Auf die Anzahl der Runden einigen sich die Spieler vor Spielbeginn im Framework und so oft werden alle drei Phasen dann durchlaufen. Am Spielende kommt eine Übersicht und man hat die Möglichkeit ein neues Spiel zu starten.
+Auf die Anzahl der Runden und weitere Optionen einigen sich die Spieler vor Spielbeginn in der [Spieleinstellung](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spieleinstellung) und so oft werden alle drei Phasen dann durchlaufen. Am Spielende kommt eine Übersicht und man hat die Möglichkeit ein neues Spiel zu starten.

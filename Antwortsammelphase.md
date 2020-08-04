@@ -1,5 +1,3 @@
-# Antwortsammelphase
-
 In der Antwortsammelphase soll sich jeder Spieler zur angezeigten Frage eine falsche Antwort ausdenken.
 
 [Video der Antwortsammelphase]

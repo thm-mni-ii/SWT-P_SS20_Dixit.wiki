@@ -10,8 +10,11 @@
 * [UseCase Diagramm](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/UseCase-Diagramm)
 * [mögliche Features](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/M%C3%B6gliche-Features)
 
-### Mirror Network
-* [Synchronisierter Timer Test](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Synchronisierter-Timer-Test)
+### Funktionalität
+* Spielablauf - ein Überblick
+* Antwortsammelphase
+* Auswqahlphase
+* Auswertungsphase
 
 ### Datenbank
 * [Implementation der Datenbankschnittstelle](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Implementation-der-Datenbankschnittstelle)

@@ -1,5 +1,5 @@
 ## Willkommen zu dem SWT-P_SS20_Dixit  Wiki
-In diesem Wiki findet ihr alle Informationen zu userem Dixit Projekt.
+In diesem Wiki findet ihr alle Informationen zu unserem Dixit Projekt.
 Hier wird eine Übersicht über unser Spielprinzip, die Entwickelung in Form von Sprits und unsere verwendeten Technologien gegeben.
 
 

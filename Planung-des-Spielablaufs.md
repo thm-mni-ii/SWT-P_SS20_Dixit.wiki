@@ -1,6 +1,6 @@
 Um den Spielablauf gut planen und implementieren zu können, haben wir uns für die Entwickelung für ein UseCase Diagramm entschieden. Dabei haben wir alle Spielphasen mit der Beinutzerinteraktion und Sonderfällen festgehalten:
 
-## UseCase-Diagramm für den Ablauf einer Runde
+# UseCase-Diagramm für den Ablauf einer Runde
 
 ![Use Case of One Round](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/UseCaseDiagrams/useCaseGame.png)
 
@@ -51,8 +51,8 @@ Um den Spielablauf gut planen und implementieren zu können, haben wir uns für 
 |Ablauf              | Standardablauf: <br>* Antwortsammelphase<br>* Auswahlphase<br>* Auswertungsphase|
 
 
-### Spiel
-Für den Ablauf eines Spieles hatten wir uns den folgenden Ablauf überlegt, doch im Laufe der Entwickelung stellt sich heraus, dass dies im Framework, aus dem das Spiel heraus gestartet wird, geregelt wird. Hier findet ihr trotzdem einen Überblick zu unseren Übelegungen, ebenfalls in Form eines UseCase Diagramms.
+# UseCase-Diagramm für den Ablauf eines Spiels
+Für den Ablauf eines Spieles hatten wir uns den folgenden Ablauf überlegt, doch im Laufe der Entwickelung stellt sich heraus, dass dies im Framework, aus dem das Spiel heraus gestartet wird, geregelt wird. Hier findet ihr trotzdem einen Überblick zu unseren Überlegungen, ebenfalls in Form eines UseCase Diagramms.
 
 |   |   |
 |---|---|

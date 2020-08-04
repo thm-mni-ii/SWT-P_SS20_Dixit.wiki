@@ -5,6 +5,7 @@ In dieser Phase bekommt jeder Spieler seine Punkte angezeigt und eine Rangliste 
 Dabei gibt es Punkte für...
 * die richtige Antwort (3 Punkte)
 * eine „gute falsche“ Antwort (1 Punkt für jeden anderen Spieler, der auf die eigene Antwort tippt)  
+
 Aber das Spiel lässt sich nicht austricksen! Es gibt Minuspunkte.
 
 ## Die Minuspunkte

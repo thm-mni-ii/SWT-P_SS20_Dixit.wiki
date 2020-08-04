@@ -18,7 +18,7 @@
 
 ### Funktionalität
 #### Datenbank
-* Firbase
+* Cloud Firestore
 * [Implementation der Datenbankschnittstelle](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Implementation-der-Datenbankschnittstelle)
 #### Netzwerk
 * Mirror

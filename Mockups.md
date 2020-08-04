@@ -1,4 +1,6 @@
 ## Mochups
+Hier findet ihr die ersten Entwürfe zu unserem Desgin.
+
 
 Eigene Anwortphase:
 ![UIQuestionAnswer](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/UIMockup/UIQuestionAnswer.png)

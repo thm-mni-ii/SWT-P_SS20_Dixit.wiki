@@ -1,4 +1,6 @@
-## Notizen für mögliche Features
+Es folgt eine Übersicht zu möglichen Features, die wir uns im Laufe der Entwicklung überlegt hatten, jedoch noch nicht umgesetzt wurden.
+
+## Notizen zu möglichen Features
 * Beschwerde durch andere Spieler, da eine Antwort inhaltlich richtig war
 * Gleichheitsvergleiche auf inhaltliche Vergleiche erweitern, beispielsweise Synonyme-API
 * 3D Design
@@ -7,6 +9,5 @@
 * Fragen bzw Fragenset Auswahl zu Beginn des Spiels durch Host (+ Anzahl der gewünschten Runden)
 
 ### Visuelle Features:
-* Karten umdrehen
 * Konfettianimation für Gewinner
 * THM Logo codieren auf Basis der Fragen Kategorie oder Fachbereich

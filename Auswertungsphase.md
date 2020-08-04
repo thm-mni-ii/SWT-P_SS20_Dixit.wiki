@@ -1,4 +1,3 @@
-# Auswertungsphase
 In dieser Phase bekommt jeder Spieler seine Punkte angezeigt und eine Rangliste wird erstellt.
 
 [Video der Auswertungsphase]

@@ -14,7 +14,7 @@
 * Spielablauf - ein Überblick
 * Antwortsammelphase
 * Auswahlphase
-* Auswertungsphase
+* [Auswertungsphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswertungsphase)
 
 ### Funktionalität
 #### Datenbank

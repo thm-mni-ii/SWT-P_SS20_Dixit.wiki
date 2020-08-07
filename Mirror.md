@@ -15,4 +15,11 @@ Um Informationen zu senden, können entsprechende Argumente angegeben werden.
 Außerdem ist es möglich Methoden als Server-Only oder Client-Only zu deklarieren. GameObjcts können ebenefalls als Server-Only deklariert werden.
 Das ist hilfreich, um Daten oder Funktionen zu kapseln oder von den Clients auszulagern.
 
+Im folgenden Diagramm ist der Aufbau des Netzwerkes mit Server und Clients graphisch dargestellt:
+
+Abgerundete Kästen sind Spielinstanzen, die sich über Mirror verbunden haben.  
+Die Rechtecke sind GameObjects. Ein Fett gedruckter Name zeigt an, dass das Objekt in Dieser Spielinstanz erstellt wurde.
+
+![](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Diagramms/ClientServer.png?raw=true)
+
 Wie diese Prinzipien in unserem Spiel angewendet wurden kann man [hier](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Netzwerkaufbau) sehen.

@@ -13,7 +13,9 @@ In der Quizphase stehen alle von den Spielern eingereichten Antworten und die vo
 Nach der Beantwortung kommt die Auswertung.
 Punkte werden für die richtige Antwort vergeben und man kann Extrapunkte erhalten, wenn Mitspieler auf die eigene, selbstausgedachte Antwort tippen. (Für Tippen auf die eigene Antwort gibt es keine Punkte)
 
-Man kann beliebig viele Runden spielen, am Ende gewinnt der Spieler mit den meisten Punkten :)
+Man kann beliebig viele Runden spielen, am Ende gewinnt der Spieler mit den meisten Punkten :) 
+
+Einen genauen Überblick der Spiellogik ist [hier](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spielablauf-----ein-%C3%9Cberblick) festgehalten.
 
 ## Organisatorisches
 Das Projekt entstand im Rahmen der Veranstaltung Softwaretechnik-Projekt im Sommersemester 2020.

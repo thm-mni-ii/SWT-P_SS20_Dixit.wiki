@@ -14,3 +14,22 @@ Nach der Beantwortung kommt die Auswertung.
 Punkte werden für die richtige Antwort vergeben und man kann Extrapunkte erhalten, wenn Mitspieler auf die eigene, selbstausgedachte Antwort tippen. (Für Tippen auf die eigene Antwort gibt es keine Punkte)
 
 Man kann beliebig viele Runden spielen, am Ende gewinnt der Spieler mit den meisten Punkten :)
+
+## Organisatorisches
+Das Projekt entstand im Rahmen der Veranstaltung Softwaretechnik-Projekt im Sommersemester 2020.
+
+Tutoren: Leon Peuling, Juri Helmut 
+Dozent: Dennis Priefer
+
+Verwendete Technologien:
+* C#
+* Unity 2019.312f1
+* [Mirror](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mirror)
+* [Cloud-Firestore Database](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Cloud-Firestore)
+
+## Unser Team
+* Nils Aron Bourcarde
+* Nicole Gerbershagen
+* Sophia Heck
+* Hans Sebastian Pöhlmann
+* Benjamin Siderius-Manning

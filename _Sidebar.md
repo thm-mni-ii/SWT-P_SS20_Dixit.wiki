@@ -3,6 +3,7 @@
 * [Home](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki)
 * [Ein Dixit Spiel](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Ein-Dixit-Spiel)
 * [Motivation & Vorteile](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Motivation-&-Vorteile)
+* [Design](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Design)
 
 ### Entwicklungs Prozess
 * [Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mockups)

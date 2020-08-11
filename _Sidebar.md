@@ -9,8 +9,8 @@
 * [Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Mockups)
 * [Planung des Netzwerks](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Planung-des-Netzwerks)
 * [Planung des Spielablaufs](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Planung-des-Spielablaufs)
-* [mögliche Features](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/M%C3%B6gliche-Features)
 * [Gleichheitvergleiche](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Gleichheitvergleiche)
+* [mögliche Features](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/M%C3%B6gliche-Features)
 
 ### Spiellogik
 * [Spielablauf ein Überblick](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spielablauf-----ein-%C3%9Cberblick)

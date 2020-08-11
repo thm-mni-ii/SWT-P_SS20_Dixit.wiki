@@ -9,7 +9,9 @@ Die Spielkarten:
 ## Die Spielphasen
 Unser Spiel sieht wie folgt aus:
 
-![Bilder der Spielphasen]()
+<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/WriteAnswerPhase.png" alt="Video der Antwortsammelphase" width="600">\
+<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/ChooseAnswerPhase.png" alt="Video der Auswahlphase" width="600">\
+<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/EvalPhase.png" alt="Video der Auswertungsphase" width="600">
 
 ## Lizenzen
 

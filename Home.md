@@ -15,7 +15,7 @@ Punkte werden für die richtige Antwort vergeben und man kann Extrapunkte erhalt
 
 Man kann beliebig viele Runden spielen, am Ende gewinnt der Spieler mit den meisten Punkten :) 
 
-Ein genauer Überblick der Spiellogik ist [hier](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spielablauf-----ein-%C3%9Cberblick) festgehalten.
+Ein genauer Überblick der Spiellogik ist [hier](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spielablauf) festgehalten.
 
 ## Organisatorisches
 Das Projekt entstand im Rahmen der Veranstaltung Softwaretechnik-Projekt im Sommersemester 2020.

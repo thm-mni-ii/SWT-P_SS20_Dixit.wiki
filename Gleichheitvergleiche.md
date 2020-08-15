@@ -13,7 +13,7 @@ Allgemeine Regeln:
 * für Zahlen kleiner als 100: (Einer als Wort) + "und" + (Zehner als Wort) + "zig"
 * für Zahlen kleiner als 1000: (Hunderter als Wort) + "hundert" + Wort für Zahlen kleiner als 100
 
-Dabei weißt die deutsche Sprache jedoch einige Besonderheiten auf, die von unserem Spiel auch erkannt werden:
+Dabei weist die deutsche Sprache jedoch einige Besonderheiten auf, die von unserem Spiel auch erkannt werden:
 * 0 (die null ist an jeder anderen Stelle stumm)
 * 1 ("eins" vs "ein" wir in "einundzwanzig", "einhundert", ...
 * 11 ("elf" vs "einzehn"), 12 ("zwölf" vs "zweizehn")

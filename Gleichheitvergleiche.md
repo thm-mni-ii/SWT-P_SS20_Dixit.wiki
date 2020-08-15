@@ -17,8 +17,8 @@ Dabei weist die deutsche Sprache jedoch einige Besonderheiten auf, die von unser
 * 0 (die null ist an jeder anderen Stelle stumm)
 * 1 ("eins" vs "ein" wir in "einundzwanzig", "einhundert", ...
 * 11 ("elf" vs "einzehn"), 12 ("zwölf" vs "zweizehn")
-* 13-19 (da kein "und" dazwischen ist "dreizehn" vs "dreiundzwanzig")
-* Glatte Zehner (10,20,..) (da hier Einer und "und" weggelassen wird)
+* 13-19 (da kein "und" dazwischen ist, "dreizehn" vs "dreiundzehn", außerdem "zehn" statt "ein-zig")
+* Glatte Zehner (20,30,..) (da hier Einer und "und" weggelassen wird)
 * 16/60 ("sech-zehn/zig" vs "sechs-zehn/zig", 17/70 ("sieb-zehn/zig" vs "sieben-zehn/zig")
 * 20 ("zwanzig" vs "zweizig")
 * 30 ("dreißig" vs "dreizig" (alle anderen Zehner haben "zig"))

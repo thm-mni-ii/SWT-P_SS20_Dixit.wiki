@@ -2,11 +2,26 @@ Welche Antworten sind gleich? In dieser kurzen Zusammenfassung geht es darum Mö
 
 ## Zahlen in Ziffern oder Worten
 
-Um die Gleichheit von Zahlen in Ziffern und Wort zu erkennen, kann man die Ziffern zunächst einfach in Wert umwandeln und das "Stellenwertwort" hinzufügen bzw bei zweistelligen zahlen Einer und Zehner vertauschen:
+In unsern Spiel sollen Zahlen in Worten oder Ziffern die kleiner als 1000 sind, als gleich angesehen werden.
+
+Um die Gleichheit von Zahlen in Ziffern und Wort zu erkennen, kann man die Ziffern zunächst einfach in Wert umwandeln und das "Stellenwertwort" hinzufügen bzw bei zweistelligen Zahlen Einer und Zehner vertauschen:
 
 234 -> zwei-hundert-vier-und-dreißig
 
-Randfälle sind hierbei: 11 ("elf" vs "einszehn"), 12 ("zwölf" vs "zweizehn"), 13-19 (da kein "und" dazwischen ist "dreizehn" vs "dreiundzwanzig").
+Allgemeine Regeln:
+* für Zahlen kleiner als 10: Zahlenwert als Wort
+* für Zahlen kleiner als 100: (Einer als Wort) + "und" + (Zehner als Wort) + "zig"
+* für Zahlen kleiner als 1000: (Hunderter als Wort) + "hundert" + Wort für Zahlen kleiner als 100
+
+Dabei weißt die deutsche Sprache jedoch einige Besonderheiten auf, die von unserem Spiel auch erkannt werden:
+* 0 (die null ist an jeder anderen Stelle stumm)
+* 1 ("eins" vs "ein" wir in "einundzwanzig", "einhundert", ...
+* 11 ("elf" vs "einzehn"), 12 ("zwölf" vs "zweizehn")
+* 13-19 (da kein "und" dazwischen ist "dreizehn" vs "dreiundzwanzig")
+* Glatte Zehner (19,20,..) (da hier Einer und "und" weggelassen wird)
+* 16/60 ("sech-zehn/zig" vs "sechs-zehn/zig", 17/70 ("sieb-zehn/zig" vs "sieben-zehn/zig")
+* 20 ("zwanzig" vs "zweizig")
+* 30 ("dreißig" vs "dreizig" (alle anderen Zehner haben "zig"))
 
 ## Rechtschreibung testen
 

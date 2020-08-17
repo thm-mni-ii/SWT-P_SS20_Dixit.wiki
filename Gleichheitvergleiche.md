@@ -15,7 +15,7 @@ Allgemeine Regeln:
 
 Dabei weist die deutsche Sprache jedoch einige Besonderheiten auf, die von unserem Spiel auch erkannt werden:
 * 0 (die null ist an jeder anderen Stelle stumm)
-* 1 ("eins" vs "ein" wir in "einundzwanzig", "einhundert", ...
+* 1 ("eins" vs "ein" wir in "einundzwanzig", "einhundert", ... )
 * 11 ("elf" vs "einzehn"), 12 ("zwölf" vs "zweizehn")
 * 13-19 (da kein "und" dazwischen ist, "dreizehn" vs "dreiundzehn", außerdem "zehn" statt "ein-zig")
 * Glatte Zehner (20,30,..) (da hier Einer und "und" weggelassen wird)

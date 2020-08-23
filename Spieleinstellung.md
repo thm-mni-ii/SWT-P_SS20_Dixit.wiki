@@ -1,6 +1,10 @@
-In unserem Spiel sollen folgende Einstellungen möglich sein:
-* Rundenanzahl(Slider 3 bis x)
-* Fragensammlung ID(Textfeld)
-* Timerzeiten(vielleicht ein Regler der von 10 bis 60 geht) für die Antwortsammelphase und die Auswahlphase
+Es sind folgende Einstellungen für das Spiel möglich:
 
-Nach Laden der Fragesammelung soll x als Anzahl der Fragen im Fragenset gesetzt werden, sodass man maximal alle Fragen einmal durchspielen kann.
+* Es kann die Rundenanzahl, also die Anzahl der Fragen eingestellt werden.  
+    Mindestens 3 Runden müssen gespielt werden, maximal werden alle Fragen in der Fragesammlung einmal durch gespielt.
+
+* Die Fragesammlung die gespielt werden soll muss ausgewählt werden.  
+    Da verschiedene Fragesammlungen zur Auswahl stehen, muss eine ausgewählt werden indem die ID in ein Textfeld eingegeben wird.
+
+* Zeiten der Timer im Spiel können eingestellt werden.  
+    Die Timer der Antwortsammelphase und der Auswahlphase können von 10 bis 60 Sekunden eingestellt werden. So ist es möglich sich mehr zeit beim beantworten zu lassen oder sich etwas stressen.

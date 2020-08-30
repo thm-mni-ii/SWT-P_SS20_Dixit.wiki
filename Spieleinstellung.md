@@ -8,3 +8,7 @@ Es sind folgende Einstellungen für das Spiel möglich:
 
 * Zeiten der Timer im Spiel können eingestellt werden.  
     Die Timer der Antwortsammelphase und der Auswahlphase können von 10 bis 60 Sekunden eingestellt werden. So ist es möglich sich mehr Zeit beim Beantworten zu lassen oder sich etwas stressen.
+
+Diese können im Framework gesetzt werden:
+
+![Lobby](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/lobby.png)

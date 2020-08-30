@@ -1,5 +1,5 @@
 
-Hier findet ihr die ersten Entwürfe zu unserem Design.
+Hier findet ihr die ersten Entwürfe zu unserem Design. Für den groben Aufbau der GUI orientierten wir uns an dem ![Vorgänger Dixit Projekt](https://github.com/thm-mni-ii/SWTP_WS19-20_game/wiki/Mockup-und-visueller-Spielablauf).
 
 
 Eigene Anwortphase:

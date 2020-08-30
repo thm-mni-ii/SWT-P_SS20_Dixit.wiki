@@ -10,6 +10,7 @@
 * [Planung des Netzwerks](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Planung-des-Netzwerks)
 * [Planung des Spielablaufs](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Planung-des-Spielablaufs)
 * [Gleichheitvergleiche](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Gleichheitvergleiche)
+* [Tests](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Tests)
 * [mögliche Features](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/M%C3%B6gliche-Features)
 
 ### Spiellogik

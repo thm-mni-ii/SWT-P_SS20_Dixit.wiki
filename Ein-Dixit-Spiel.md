@@ -1,4 +1,4 @@
-Unser Dixit Lernspiel orientiert sich an dem Brettspiel [Dixit](https://www.brettspiele-magazin.de/dixit/). Das kommunikative Familienspiel wird mit Bildern gespielt. Ein Spieler trifft als Erzähler eine Aussage zu einer seiner Bildkarten. Die anderen Spieler wählen eine möglichst passende ihre Bildkarten dazu aus. Nun raten die Spieler welche die Karte des Erzählers war. 
+Unser Dixit Lernspiel orientiert sich an dem Brettspiel [Dixit](https://www.brettspiele-magazin.de/dixit/). Das kommunikative Familienspiel wird mit Bildern gespielt. Ein Spieler trifft als Erzähler eine Aussage zu einer seiner Bildkarten. Die anderen Spieler wählen eine möglichst passende ihrer Bildkarten dazu aus. Nun raten die Spieler welche die Karte des Erzählers war. 
 
 ![Dixit Spielkarten](https://a6v5m9v8.rocketcdn.me/bilder/Dixit-Brettspiel-Beispiel-2.jpg) <br>
 _Eine Beispiel könnte sein: "Was ist Vergänglichkeit?"_

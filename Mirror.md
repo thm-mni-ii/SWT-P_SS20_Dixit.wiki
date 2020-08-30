@@ -12,7 +12,7 @@ Zur Kommunikation werden hauptsächlich so genannte Remote Actions verwendet:
 * Commands führen eine Methode im entsprechenden GameObject des Servers aus.
 
 Um Informationen zu senden, können entsprechende Argumente angegeben werden.
-Außerdem ist es möglich Methoden als Server-Only oder Client-Only zu deklarieren. GameObjcts können ebenefalls als Server-Only deklariert werden.
+Außerdem ist es möglich Methoden als Server-Only oder Client-Only zu deklarieren. GameObjects können ebenfalls als Server-Only deklariert werden.
 Das ist hilfreich, um Daten oder Funktionen zu kapseln oder von den Clients auszulagern.
 
 Im folgenden Diagramm ist der Aufbau des Netzwerkes mit Server und Clients graphisch dargestellt:

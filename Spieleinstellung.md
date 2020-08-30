@@ -7,4 +7,4 @@ Es sind folgende Einstellungen für das Spiel möglich:
     Da verschiedene Fragesammlungen zur Auswahl stehen, muss eine ausgewählt werden indem die ID in ein Textfeld eingegeben wird.
 
 * Zeiten der Timer im Spiel können eingestellt werden.  
-    Die Timer der Antwortsammelphase und der Auswahlphase können von 10 bis 60 Sekunden eingestellt werden. So ist es möglich sich mehr zeit beim beantworten zu lassen oder sich etwas stressen.
+    Die Timer der Antwortsammelphase und der Auswahlphase können von 10 bis 60 Sekunden eingestellt werden. So ist es möglich sich mehr Zeit beim Beantworten zu lassen oder sich etwas stressen.

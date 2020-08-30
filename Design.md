@@ -19,3 +19,4 @@ Im Spiel haben wir weitestgehend alles selbst implementiert.
 
 Lediglich das Hintergrundbild stammt von [Pixabay](https://pixabay.com/de/photos/holz-boden-hintergrund-brett-brown-1866654/) mit freier Lizenz und bei den Font haben wir uns für [BioRhyme](https://fonts.google.com/specimen/BioRhyme) und [Cabin](https://fonts.google.com/specimen/Cabin) aus den Google Font mit Open Font License entschieden.
 Was die Lizenz zur Hintergrundmusik angeht sind wir uns ein wenig unsicher. Der Pianist scheint seine Aufnahmen unter einer Fair Use Lizenz zu veröffentlichen. Google erkennt die Aufnahme fälschlicherweise als von Sony Music Entertainment lizenziert. Die Komposition selbst ist natürlich Public Domain.
+Alle Icons haben wir von [Icons8](https://icons8.de/), die auch unter einer freien Lizenz liegen.

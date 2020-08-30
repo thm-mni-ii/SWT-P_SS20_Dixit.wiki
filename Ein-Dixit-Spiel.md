@@ -5,7 +5,7 @@ _Eine Beispiel könnte sein: "Was ist Vergänglichkeit?"_
 
 Das Spiel des Jahres 2010 überzeugt bis heute mit der innovativen Spielidee und fordert die Spieler zu Kreativität und Kommunikation heraus.
 
-In unserem Spiel werden statt Bildkarten Lernfragen genutzt, die Rolle des Erzählers übernimmt dabei der Server. Zu jeder Lernfrage sollen sich alle Spieler eine möglichst plausibele, aber dennnoch falsche Antwort ausdenken, um ihre Mitspieler zu verwirren. Punkte gibt es am Ende nämlch nicht nur für die Auswahl der richtigen Antwort, sondern auch für jeden anderen Spieler, der auf die eigene Antwort getippt hat.
+In unserem Spiel werden statt Bildkarten Lernfragen genutzt, die Rolle des Erzählers übernimmt dabei der Server. Zu jeder Lernfrage sollen sich alle Spieler eine möglichst plausible, aber dennoch falsche Antwort ausdenken, um ihre Mitspieler zu verwirren. Punkte gibt es am Ende nämlich nicht nur für die Auswahl der richtigen Antwort, sondern auch für jeden anderen Spieler, der auf die eigene Antwort getippt hat.
 
 <img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/ChooseAnswerPhase.png" alt="Video der Antwortsammelphase" width="600">
 

@@ -11,7 +11,7 @@ Aber das Spiel lässt sich nicht austricksen! Es gibt Minuspunkte.
 
 ## Die Minuspunkte
 Man bekommt je einen Minuspunkt, wenn ...
-* man eine eigene Antwort ausgewählt hat
+* man die eigene Antwort ausgewählt hat
 * man keine Antwort abgegeben hat
 * man die richtige Antwort abgegeben hat
 

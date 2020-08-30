@@ -1,12 +1,13 @@
 ## Willkommen zu unserem Quiscit Wiki
 In diesem Wiki findet ihr alle Informationen zu unserem Quiscit Projekt.
 Hier wird eine Übersicht über unser Spielprinzip, die Entwickelung in Form von Sprints und unsere verwendeten Technologien gegeben.  
-Unser Dixit ist ein Lernspiel, dass die kompetitive und spielerische Komponenten ausnutzt, um den Nutzern eine [interessante und hilfreiche Lernumgebung](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Motivation-&-Vorteile) zu bieten. 
+Unser Quiscit ist ein Lernspiel, dass die kompetitive und spielerische Komponenten ausnutzt, um den Nutzern eine [interessante und hilfreiche Lernumgebung](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Motivation-&-Vorteile) zu bieten. 
 
 Die Dokumentation zu unserem Code findet ihr [hier](https://thm-mni-ii.github.io/SWT-P_SS20_Dixit/index.html).
 
 ## Spielprinzip
 Unser Quiscit-Lernspiel ist eine [Abwandelung des Gesellschaftsspiels Dixit](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Ein-Dixit-Spiel).
+Wie auch der Name "Dixit" (lat. er/sie/es hat gesagt) stammt der Name für unser Spiel aus dem Lateinischen. Dabei ist Quiscit eine Anspielung auf den Fragesatz "quis scit" was übersetzt "wer weiß" bedeutet. Das ist gerade deshalb angemessen und relevant, da in unserem Spiel der Fokus nicht auf der Erzählung und Interpretation der Karten liegt, sondern hier Thematisches Wissen abgefragt wird. 
 
 Eine Runde beginnt mit dem Sammeln von Antworten zu einer gegebenen Frage. Dabei soll sich jeder eine möglichst plausible (aber nicht korrekte) Antwort ausdenken und abgeben.
 In der Quizphase stehen alle von den Spielern eingereichten Antworten und die vom Computer zur Verfügung gestellte richtige Anwort zur Auswahl. Die Spieler sollen die Frage nach bestem Wissen beantworten.

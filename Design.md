@@ -2,16 +2,16 @@
 
 Die Spielkarten:
 
-<img height="400" alt="Back of card" src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/CardBack.png">
-<img height="400" alt="InputCard" src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/InputCard.png">
-<img height="400" alt="QuestionCard" src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/QuestionCard.png">
+<img height="400" alt="Back of card" src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/CardBack.png">
+<img height="400" alt="InputCard" src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/InputCard.png">
+<img height="400" alt="QuestionCard" src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/QuestionCard.png">
 
 ## Die Spielphasen
 Unser Spiel sieht wie folgt aus:
 
-<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/WriteAnswerPhase.png" alt="Video der Antwortsammelphase" width="600">\
-<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/ChooseAnswerPhase.png" alt="Video der Auswahlphase" width="600">\
-<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/EvalPhase.png" alt="Video der Auswertungsphase" width="600">
+<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/WriteAnswerPhase.png" alt="Video der Antwortsammelphase" width="600">\
+<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/ChooseAnswerPhase.png" alt="Video der Auswahlphase" width="600">\
+<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/EvalPhase.png" alt="Video der Auswertungsphase" width="600">
 
 ## Lizenzen
 

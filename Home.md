@@ -9,7 +9,7 @@ Die Dokumentation zu unserem Code findet ihr [hier](https://thm-mni-ii.github.io
 Unser Dixit-Lernspiel ist eine [Abwandelung des Gesellschaftsspiels Dixit](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Ein-Dixit-Spiel).
 
 Eine Runde beginnt mit dem Sammeln von Antworten zu einer gegebenen Frage. Dabei soll sich jeder eine möglichst plausible (aber nicht korrekte) Antwort ausdenken und abgeben.
-In der Quizphase stehen alle von den Spielern eingereichten Antworten und die von Computer zu Verfügung gestellte richtige Anwort zur Auswahl. Die Spieler sollen die Frage nach bestem Wissen beantworten.
+In der Quizphase stehen alle von den Spielern eingereichten Antworten und die vom Computer zur Verfügung gestellte richtige Anwort zur Auswahl. Die Spieler sollen die Frage nach bestem Wissen beantworten.
 Nach der Beantwortung kommt die Auswertung.
 Punkte werden für die richtige Antwort vergeben und man kann Extrapunkte erhalten, wenn Mitspieler auf die eigene, selbstausgedachte Antwort tippen. (Für Tippen auf die eigene Antwort gibt es keine Punkte)
 

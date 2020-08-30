@@ -2,7 +2,7 @@ Um den Spielablauf gut planen und implementieren zu können, haben wir uns für 
 
 # UseCase-Diagramm für den Ablauf einer Runde
 
-![Use Case of One Round](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/UseCaseDiagrams/useCaseGame.png)
+![Use Case of One Round](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Diagramms/UseCaseDiagrams/useCaseGame.png)
 
 ### Antwortsammelphase
 |   |   |
@@ -65,4 +65,4 @@ Für den Ablauf eines Spieles hatten wir uns den folgenden Ablauf überlegt, doc
 |Ablauf              | Standablauf: <br> * Spielkonfiguration mit Anzahl der Runden<br>* Spielstart <br> * Durchlauf der Runden <br> * Ranking <br>* Möglichkeit neues Spiel zu starten <br><br> Spezialfall: <2 Spieler <br>* die Mindestspieleranzahl von 2 ist nicht erreicht <br> -> Spiel kann nicht gestartet werden|
 
 
-![Use Case Room](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/UseCaseDiagrams/useCaseRoom.png)
+![Use Case Room](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Diagramms/UseCaseDiagrams/useCaseRoom.png)

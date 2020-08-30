@@ -1,5 +1,9 @@
 Welche Antworten sind gleich? In dieser kurzen Zusammenfassung geht es darum Möglichkeiten zu finden, das Prüfen auf der Abgabe einer richtigen Antwort zu optimieren und somit z.b Rechtschreibfehler zu erkennen.
 
+## Leerzeichen Und Groß- und Kleinschreibung
+
+Alle Groß- und Kleinschreibung wird bei uns als gleich betrachtet und auch Leerzeichen am Anfang und Ende oder doppelte in der Mitte entfernt.
+
 ## Zahlen in Ziffern oder Worten
 
 In unserem Spiel sollen Zahlen in Worten oder Ziffern die kleiner als 1000 sind, als gleich angesehen werden.
@@ -36,3 +40,5 @@ Beispielsweise beim Wort: Baumstumpf und baumstumf kann die Bearbeitungsdistanz 
 So kann eine Abweichung mit einer sehr kleine Levenshtein-Distanz als gleich angesehen werden.
 
 Natürlich bleibt das Risiko hierbei bestehen, dass die Worte doch inhaltlich anders gemeint waren, deshalb muss hier ein Praxistest erfolgen.
+
+Um dieses Risiko möglichst gering zuhalten, haben wir die Distanz unter der Antworten als gleich betrachtet werden, von der Länge der Antwort abhängig gemacht, dabei haben wir uns für eine Gleichheit auf 20% fesgelegt.

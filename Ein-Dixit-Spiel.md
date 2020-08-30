@@ -7,7 +7,7 @@ Das Spiel des Jahres 2010 überzeugt bis heute mit der innovativen Spielidee und
 
 In unserem Spiel werden statt Bildkarten Lernfragen genutzt, die Rolle des Erzählers übernimmt dabei der Server. Zu jeder Lernfrage sollen sich alle Spieler eine möglichst plausible, aber dennoch falsche Antwort ausdenken, um ihre Mitspieler zu verwirren. Punkte gibt es am Ende nämlich nicht nur für die Auswahl der richtigen Antwort, sondern auch für jeden anderen Spieler, der auf die eigene Antwort getippt hat.
 
-<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/ChooseAnswerPhase.png" alt="Video der Antwortsammelphase" width="600">
+<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/ChooseAnswerPhase.png" alt="Video der Antwortsammelphase" width="600">
 
 Dozenten oder Lehrer, die ihren Schülern oder Studenten die Möglichkeit zur interaktiver Auseinandersetzung mit dem Lernstoff bieten wollen, sind hier genau richtig.
 

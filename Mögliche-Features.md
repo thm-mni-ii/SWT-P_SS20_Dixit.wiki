@@ -3,7 +3,7 @@ Es folgt eine Übersicht zu möglichen Features, die wir uns im Laufe der Entwic
 ### Spiellogik
 * Beschwerde durch andere Spieler, da eine Antwort inhaltlich richtig war
 * Gleichheitsvergleiche auf inhaltliche Vergleiche erweitern, beispielsweise Synonyme-API
-* Zusätzliche falsche Antwort generieren lassen 
+* Zusätzliche falsche Antwort generieren lassen (falls ansonsten nicht genug falsche Antworten zur Auswahl stehen)
 * Zusätzliche falsche Antworten durch Computer generiert auf Basis von oft getippten falschen Antworten
 
 ### Visuelles

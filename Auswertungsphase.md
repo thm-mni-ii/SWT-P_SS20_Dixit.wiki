@@ -32,6 +32,6 @@ Dies bietet eine zusätzliche Lernfunktion, so wird nämlich nicht nur eine Antw
 ## Ein eigenes Lerntempo
 Zum Ende jeder Runde werden, die von den Spielern erreichten, Punkte angezeigt und es erscheint ein „Weiter“-Button. Dieser ermöglicht es den Spielern die nächste Runde erst dann zu starten, wenn sie dazu auch bereit sind. Da der Screen Transparent ist, gibt das die Möglichkeit nochmal Frage und Antwort zu sehen und darüber nachzudenken oder sich mit Mitspielern auszutauschen, was den Lerneffekt des Spiels unterstützt.
 
-![Auswertungswertungsphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/EvalPhase_showOwners.png)
+![Auswertungswertungsphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/EvalPhase.png)
 
 Wenn mindestens die Hälfte der Spieler den Weiter-Button gedrückt hat, startet ein Timer. Wenn dieser abläuft, wird automatisch die nächste Runde gestartet, um ein allzu langes Warten auf Mitspieler zu vermeiden.

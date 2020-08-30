@@ -4,7 +4,7 @@ In der Auswahlphase gilt es die richtige Antwort zu finden.
 <img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/ChooseAnswerPhase.png" alt="Video der Auswahlphase" width="800">
 
 
-Jeder Spieler hat nun bis zum Ablauf des Timers Zeit, eine Antwort auszuwählen. Innerhalb dieser Zeit kann man sich auch beliebig zwischen den Antworten umentscheiden. Was bei 0s ausgewählt ist, wird abgegeben.
+Jeder Spieler hat nun bis zum Ablauf des Timers Zeit, eine Antwort auszuwählen. Innerhalb dieser Zeit kann man seine Auswahl beliebig oft überdenken und ändern. Was bei 0s ausgewählt ist, wird abgegeben.
 
 Wenn man nichts ausgewählt hat, bekommt man auch keine Punkte.
 

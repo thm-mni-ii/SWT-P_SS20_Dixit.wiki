@@ -2,7 +2,7 @@ Welche Antworten sind gleich? In dieser kurzen Zusammenfassung geht es darum Mö
 
 ## Zahlen in Ziffern oder Worten
 
-In unsern Spiel sollen Zahlen in Worten oder Ziffern die kleiner als 1000 sind, als gleich angesehen werden.
+In unserem Spiel sollen Zahlen in Worten oder Ziffern die kleiner als 1000 sind, als gleich angesehen werden.
 
 Um die Gleichheit von Zahlen in Ziffern und Wort zu erkennen, kann man die Ziffern zunächst einfach in Wert umwandeln und das "Stellenwertwort" hinzufügen bzw bei zweistelligen Zahlen Einer und Zehner vertauschen:
 

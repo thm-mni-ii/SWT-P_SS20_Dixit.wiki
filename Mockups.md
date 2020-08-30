@@ -1,5 +1,5 @@
 
-Hier findet ihr die ersten Entwürfe zu unserem Desgin.
+Hier findet ihr die ersten Entwürfe zu unserem Design.
 
 
 Eigene Anwortphase:

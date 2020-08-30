@@ -23,7 +23,7 @@ In der Auswertungsphase werden die Karten aufgelöst, die Autoren der Karten ang
 
 
 ## Der Lerneffekt
-Am Ende einer Runde haben Spieler, die die Frage nicht richtig beantworten konnten, die Möglichkeit sich zu der Thematik bzw. dem Begriff zu informieren. Für diese Spieler erscheint ein Screen mit Erklärungen und Fakten passend zum Thema der Frage.   
+Am Ende einer Runde haben Spieler die Möglichkeit sich zu der Thematik bzw. dem Begriff genauer zu informieren. Hier lässt sich ein Screen mit Erklärungen und Fakten passend zum Thema der Frage aufrufen.   
 
 ![Erklärungen](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/explanations.png)
 

@@ -11,7 +11,7 @@ _Einzelene RPC Calls ausführen_
 ## Die Tests
 ![Screenshots des Test Runners](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/test_runner.png)
 
-Wir haben unsere Test entsprechend unseren Klassen angepasst, wobei wir einiger Klassen in Tests zusammengefasst haben*
+Wir haben unsere Test entsprechend unseren Klassen angepasst, wobei wir einiger Klassen in Tests zusammengefasst haben
 
 * Notifications: Notification, NotificationSystem, NotivicationCanvas
 * Database: DatabaseSetup, Question, QuestionSet 

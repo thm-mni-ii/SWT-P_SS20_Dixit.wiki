@@ -9,8 +9,7 @@ Um nun auch diese Testen zu können mussten wir innerhalb eines Test eine vollst
 _Einzelene RPC Calls ausführen_
 
 ## Die Tests
-
-[Screenshots des Test Runner]
+![Screenshots des Test Runners](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/test_runner.png)
 
 Wir haben unsere Test entsprechend unseren Klassen angepasst, wobei wir einiger Klassen in Tests zusammengefasst haben*
 

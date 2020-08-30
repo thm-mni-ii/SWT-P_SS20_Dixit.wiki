@@ -7,6 +7,6 @@ Man kann unser Spiel in die drei Phasen aufteilen:
 * [Auswahlphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswahlphase)
 * [Auswertungsphase](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Auswertungsphase)
 
-![Bild der Spielphasen](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Course/course.jpg)
+![Bild der Spielphasen](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Disgramms/Course/course.jpg)
 
 Auf die Anzahl der Runden und weitere Optionen einigen sich die Spieler vor Spielbeginn in der [Spieleinstellung](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Spieleinstellung), so oft werden die drei Phasen dann durchlaufen. Am Spielende kommt eine Übersicht und man hat die Möglichkeit ein neues Spiel zu starten.

@@ -1,6 +1,7 @@
 ## Inhalt
 ### Generell
 * [Home](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki)
+* [Installation und Spielstart](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Installation-und-Spielstart)
 * [Ein Dixit Spiel](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Ein-Dixit-Spiel)
 * [Motivation & Vorteile](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Motivation-&-Vorteile)
 * [Design](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/wiki/Design)

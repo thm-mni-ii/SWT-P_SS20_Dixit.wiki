@@ -20,8 +20,8 @@ Um das Spiel außerhalb des Frameworks zu spielen, kann man diese nachstellen. D
 ####  Mockup-Datei
 Für einen Hostspieler könnte die Info.txt wie folgt aussehen:
 
-`{"gameInfo":{"Question Set":"1","Rounds":"5","Answer Time":"25","Picking Time":"30"},"playerInfo":{"name":"Dren","isHost":true}}` 
+`{"gameInfo":{"Question Set":"0","Rounds":"3","Answer Time":"20","Picking Time":"20","playerAmount":2,"ip":"94.134.243.164"},"playerInfo":{"name":"Max","isHost":true}}` 
 
-Für einen Spieler könnte die Info.txt we folgt aussehen:
+Für einen Spieler könnte die Info.txt wie folgt aussehen:
 
-`{"gameInfo":{"Question Set":"1","Rounds":"5","Answer Time":"25","Picking Time":"30"},"playerInfo":{"name":"Fren","isHost":false}}` 
+`{"gameInfo":{"Question Set":"0","Rounds":"3","Answer Time":"20","Picking Time":"20","playerAmount":2,"ip":"94.134.243.164"},"playerInfo":{"name":"Max","isHost":false}}` 

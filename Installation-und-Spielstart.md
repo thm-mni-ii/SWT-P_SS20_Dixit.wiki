@@ -3,7 +3,7 @@ Um das Spiel zu starten, muss man sich unseren [Release](https://github.com/thm-
 
 ## Spielstart
 ### Über das Framework
-Auf dem Campus des Frameworks das Spiel "Qusicit-Suchen" und einfach beginnen.
+Auf dem Campus des Frameworks das Spiel "Qusicit" suchen und einfach beginnen.
 ![Framework](https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/framework.png)
 
 ### Ohne Framework

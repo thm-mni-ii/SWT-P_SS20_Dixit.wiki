@@ -12,7 +12,7 @@ Um das Spiel außerhalb des Frameworks zu spielen, kann man diese nachstellen. D
 #### Ordnerstruktur
 * Framework
   * Windows oder Linux oder Mac
-    * /hier liegt der build oder die Info.txt
+    * /hier liegt die Info.txt
 * Games
   * Quiscit
     * Windows oder Linux oder Mac

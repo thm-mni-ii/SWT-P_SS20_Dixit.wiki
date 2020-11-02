@@ -10,13 +10,13 @@ Auf dem Campus des Frameworks das Spiel "Qusicit" suchen und einfach beginnen.
 Um das Spiel außerhalb des Frameworks zu spielen, kann man diese nachstellen. Dazu muss die Ordnerstruktur beachtet werden und eine Mockup-Datei mit dem Titel "Info.txt" mit dem Spielinfos angelegt werden.
 
 #### Ordnerstruktur
-* Framework
-  * Windows oder Linux oder Mac
-    * /hier liegt die Info.txt
-* Games
-  * Quiscit
-    * Windows oder Linux oder Mac
-      * /liegt unser Release
+* `Framework`
+  * `Windows` oder `Linux` oder `Mac`
+    * hier liegt die `Info.txt`
+* `Games`
+  * `Quiscit`
+    * `Windows` oder `Linux` oder `Mac`
+      * hier liegt unser Release
 ####  Mockup-Datei
 Für einen Hostspieler könnte die Info.txt wie folgt aussehen:
 

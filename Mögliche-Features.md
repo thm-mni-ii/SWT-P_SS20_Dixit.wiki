@@ -9,3 +9,4 @@ Es folgt eine Übersicht zu möglichen Features, die wir uns im Laufe der Entwic
 ### Visuelles
 * Konfettianimation für Gewinner
 * THM Logo codieren auf Basis der Fragen Kategorie oder Fachbereich
+* Kästchen auf den Fragenkarten nach Schwierigkeitslevel einfärben (Videospiel Rarity System) von leicht zu schwer: weiß, grün, blau, lila, gold)

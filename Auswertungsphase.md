@@ -1,7 +1,7 @@
 In dieser Phase bekommt jeder Spieler seine Punkte angezeigt und eine Rangliste wird erstellt.
 
 
-<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/ScreenshotsGame/EvalPhase.png" alt="Video der Auswertungsphase" width="800">
+<img src="https://github.com/thm-mni-ii/SWT-P_SS20_Dixit/blob/master/Documentation/Screenshots/Game/EvalPhase.png" alt="Video der Auswertungsphase" width="800">
 
 Dabei gibt es Punkte für...
 * die richtige Antwort (3 Punkte)
